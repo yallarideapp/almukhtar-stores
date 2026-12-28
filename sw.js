@@ -4,9 +4,9 @@
 //   preview  the whole browser-only shop and its panel, which have no server, so the installed
 //            preview also opens without a connection. A photo is kept once it has been seen; one that
 //            was never seen shows the shop's mark until the connection is back.
-const KEEP = 'almukhtar-shop-cad20fd38e';
+const KEEP = 'almukhtar-shop-722d340500';
 const WHOLE = true;
-const FILES = ["./","boot.js?v=cad20fd38e","app.js?v=cad20fd38e","styles.css?v=cad20fd38e","admin/","admin/admin.js?v=cad20fd38e","admin/admin.css?v=cad20fd38e","assets/brand/icon-192.png","assets/brand/favicon.svg","assets/brand/logo-light.svg","assets/brand/logo.svg","assets/brand/name-light.svg","assets/brand/name.svg","assets/brand/ribbon.svg","assets/brand/word.svg","assets/cut/amber.webp","assets/cut/ball.webp","assets/cut/basket.webp","assets/cut/blender.webp","assets/cut/bottle-red.webp","assets/cut/bowls.webp","assets/cut/boxes.webp","assets/cut/cakestand.webp","assets/cut/cookware.webp","assets/cut/flask-red.webp","assets/cut/jug.webp","assets/cut/ladder.webp","assets/cut/lantern.webp","assets/cut/orchid.webp","assets/cut/plant-coral.webp","assets/cut/pots.webp","assets/cut/saute.webp","assets/cut/sofa.webp","assets/cut/tables.webp","assets/cut/tea.webp","assets/cut/thermos.webp"];
+const FILES = ["./","boot.js?v=722d340500","app.js?v=722d340500","styles.css?v=722d340500","admin/","admin/admin.js?v=722d340500","admin/admin.css?v=722d340500","assets/brand/icon-192.png","assets/brand/favicon.svg","assets/brand/logo-light.svg","assets/brand/logo.svg","assets/brand/name-light.svg","assets/brand/name.svg","assets/brand/ribbon.svg","assets/brand/word.svg","assets/cut/amber.webp","assets/cut/ball.webp","assets/cut/basket.webp","assets/cut/blender.webp","assets/cut/bottle-red.webp","assets/cut/bowls.webp","assets/cut/boxes.webp","assets/cut/cakestand.webp","assets/cut/cookware.webp","assets/cut/flask-red.webp","assets/cut/jug.webp","assets/cut/ladder.webp","assets/cut/lantern.webp","assets/cut/orchid.webp","assets/cut/plant-coral.webp","assets/cut/pots.webp","assets/cut/saute.webp","assets/cut/sofa.webp","assets/cut/tables.webp","assets/cut/tea.webp","assets/cut/thermos.webp"];
 const ROOT = new URL('./', self.location).pathname;
 
 // Straight from the web, past the browser's own memory: the page and its files must be of one build.
